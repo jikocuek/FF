@@ -13,7 +13,7 @@ Kamu penjaga warnet: layani gamer, perbaiki PC yang lag, antar Indomie / Es Teh 
 - 🎮 Loop game lengkap: hari demi hari, rating bintang, pesanan, PC lag, antrean kasir, biaya listrik & sewa
 - 🛒 Toko upgrade: tambah PC, kipas/AC, internet fiber, neon & dekorasi
 - 💾 Simpan otomatis (localStorage) + Lanjutkan / Game Baru
-- 🎵 Musik bergaya gamelan & efek suara (WebAudio, tanpa file audio)
+- 🎵 Musik dangdut-koplo bernuansa gamelan (kendang, suling, bass, bel, gong) & efek suara (WebAudio, tanpa file audio)
 - 📱 Kontrol sentuh (joystick + look + tombol aksi), layar penuh, kunci landscape
 - 🎨 UI modern ala glassmorphism: menu, jeda, pengaturan, toko, ringkasan harian
 
