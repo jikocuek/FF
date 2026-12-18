@@ -17,6 +17,12 @@ Kamu penjaga warnet: layani gamer, perbaiki PC yang lag, antar Indomie / Es Teh 
 - 📱 Kontrol sentuh (joystick + look + tombol aksi), layar penuh, kunci landscape
 - 🎨 UI modern ala glassmorphism: menu, jeda, pengaturan, toko, ringkasan harian
 
+## Fitur terbaru
+- 🚪 Bisa jalan **keluar lewat pintu** ke trotoar (bangku, papan menu, motor lewat).
+- 🔓 **Buka / Tutup warnet** dari papan di pintu: hari dimulai saat kamu membuka, dan kamu bisa menutup kapan saja untuk mengakhiri hari.
+- 👥 12 tipe pelanggan: biasa, gamer berhoodie, ibu-ibu, anak SD, abang ojol, polisi, om bos (bayar dobel), kapten bajak, penyihir, alien, pahlawan super, dan pocong — tiap tipe beda bayaran & kesabaran.
+- Kode dirapikan: `src/main.js` (game), `characters.js`, `audio.js`, `util.js`.
+
 ## Kontrol
 | Aksi | Desktop | HP |
 |---|---|---|
@@ -50,7 +56,10 @@ git push -u origin main
 ## Struktur
 ```
 index.html   UI (HUD, menu, toko) + CSS
-src/main.js  seluruh logika game & dunia 3D
+src/main.js  logika game & dunia 3D
+src/characters.js  model & tipe pelanggan
+src/audio.js  musik & efek suara
+src/util.js  fungsi bantu
 logo.svg     logo game
 .github/workflows/pages.yml   CI + deploy
 ```
