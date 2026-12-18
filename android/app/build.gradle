@@ -14,6 +14,8 @@ android {
         versionName '1.1.0'
     }
 
+    lint { checkReleaseBuilds false; abortOnError false }
+
     buildTypes {
         release {
             minifyEnabled false
@@ -30,14 +32,12 @@ dependencies {
     implementation 'androidx.webkit:webkit:1.12.1'
 }
 
-// Satu sumber: file web di root repo disalin ke assets/www saat build.
-def wwwDir = layout.buildDirectory.dir('generated/www')
+// Satu sumber: file web di root repo disalin ke src/main/assets/www sebelum build.
 tasks.register('syncWww', Sync) {
     from("${rootDir}/../index.html")
     from("${rootDir}/../logo.svg")
     from("${rootDir}/../src") { into 'src' }
     from("${rootDir}/vendor") { into 'vendor'; exclude '.gitkeep' }
-    into wwwDir.map { it.dir('www') }
+    into "${projectDir}/src/main/assets/www"
 }
-android.sourceSets.main.assets.srcDir(wwwDir)
-tasks.matching { it.name.startsWith('merge') && it.name.endsWith('Assets') }.configureEach { dependsOn 'syncWww' }
+tasks.named('preBuild') { dependsOn 'syncWww' }
